@@ -1,0 +1,22 @@
+# Core DL stack (CUDA 11.8 / Torch 2.6.0)
+torch==2.6.0
+torchvision==0.21.0
+torchaudio==2.6.0
+
+# Hugging Face + deps (compatible with DeepSeek-OCR)
+transformers==4.46.3
+tokenizers==0.20.3
+accelerate
+safetensors
+
+# DeepSeek-OCR Python deps commonly used in guides
+einops
+addict
+easydict
+
+# PDF & image handling
+PyMuPDF        # provides `fitz` for PDF -> image
+Pillow
+
+# (Optional but recommended) FlashAttention 2
+# flash-attn

@@ -1,0 +1,27 @@
+- These are common board lengths that are specified in inches rather than feet.  Look for these: 12-7/8, 14-7/16, 22-7/16, 80-3/4, 92-1/4, 104-1/4, 116-1/4
+
+- There are specific sizes for lams (Versalam, parallam, microlam, lvl, psl, glulam and other laminated lumber) so look for these as well, especially when looking at items that appear to be lams:
+   1-3/4x11-7/7, 1-3/4x14, 1-3/4x16, 1-3/4x7-1/4, 1-3/4x9-1/2,
+   3-1/2x11-7/8, 3-1/2x9-1/2, 3-1/2x14, 3-1/2x16,
+   5-1/4x11-7/8, 5-1/4x9-1/2, 5-1/4x14, 5-1/4x16, 5-1/4x18,
+   7x11-7/8, 7x14, 7x16, 7x18
+
+The following terms are commonly used:
+- CDX
+- DF
+- Advantage
+- T&G
+- ATG
+- All Thread
+- CDX
+- LVL
+- Micro lam
+- OSB
+- PSL
+- Parallam
+- PT
+- PTDF
+- Sturdi Floor
+- TJI
+- Versalam
+
